@@ -49,3 +49,23 @@ int main()
      printf("\nThe maximum value is :%f\n",Totalvalue);     
      return 0;
 }
+
+//output:-
+//Enter the number of items :4
+//Enter Weight and Profit for item[0] :
+//2
+//12
+//Enter Weight and Profit for item[1] :
+//1
+//10
+//Enter Weight and Profit for item[2] :
+//3
+//20
+//Enter Weight and Profit for item[3] :
+//2
+//15
+//Enter the capacity of knapsack :
+//5
+//Knapsack problems using Greedy Algorithm:
+
+//The maximum value is :38.333332
